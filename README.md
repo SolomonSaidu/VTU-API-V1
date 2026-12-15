@@ -24,7 +24,7 @@ The project was built as a backend engineering project to explore real-world con
 
 ---
 
-## Tech Stack
+## Tech Stack:
 
 | Technology   | Purpose                    |
 | ------------ | -------------------------- |
