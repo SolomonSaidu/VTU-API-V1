@@ -176,7 +176,7 @@ This separates the HTTP API from the potentially slower transaction-processing o
 
 ---
 
-# Transaction Lifecycle
+# Transaction Lifecycle:
 
 Transactions move through different states during processing.
 
