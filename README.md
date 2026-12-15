@@ -6,7 +6,7 @@ Built with **Node.js, Express, PostgreSQL, Prisma, Redis, and BullMQ**, the API 
 
 ---
 
-## Overview
+## Overview:
 
 VTU API provides backend infrastructure for purchasing airtime and data through a VTU provider.
 
