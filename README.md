@@ -43,7 +43,7 @@ The project was built as a backend engineering project to explore real-world con
 
 ---
 
-## Architecture
+## Architecture:
 
 The API uses a combination of synchronous HTTP requests, database operations, and asynchronous background jobs.
 
