@@ -86,7 +86,7 @@ Users can create schedules that execute:
 - Monthly
 - Minutely (used primarily for testing)
 
-### Scheduling architecture
+### Scheduling architecture:
 
 The project uses **cron-job.org** to periodically send an HTTP request to the API's scheduler endpoint.
 
@@ -141,7 +141,7 @@ Instead of keeping an HTTP request open while an external VTU provider processes
 
 The worker then processes the job independently.
 
-### Example flow
+### Example flow:
 
 ```text
 API Request
